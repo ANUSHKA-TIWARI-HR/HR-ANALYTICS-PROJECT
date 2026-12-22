@@ -1,0 +1,11 @@
+EmployeeID,Department,Age,YearsInCompany,LeftCompany
+1,Sales,28,2,Yes
+2,HR,32,4,No
+3,Sales,25,1,Yes
+4,IT,30,3,No
+5,HR,27,2,Yes
+6,IT,35,5,No
+7,Sales,29,3,No
+8,HR,31,4,No
+9,IT,26,1,Yes
+10,Sales,33,5,No
